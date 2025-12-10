@@ -1,0 +1,5 @@
+{
+  "name": "Manga Recap AI V2-API key",
+  "description": "An AI-powered tool to automate manga recap scripts. Upload manga pages, extract panel details, and generate cohesive narrations for video production.",
+  "requestFramePermissions": []
+}
